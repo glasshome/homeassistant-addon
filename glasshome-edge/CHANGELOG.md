@@ -1,5 +1,36 @@
 # Changelog
 
+## 1.5.0
+
+Dash 1.5 is stable. Everything the 1.5 betas and release candidates added is here for everyone.
+
+### New Features
+
+- GlassHome now has an Android app: type your Dash address once, and away from home it switches to your remote address by itself. On a wall tablet it can be the Home app, so it opens by itself when the tablet starts, and it recovers on its own if its page freezes.
+- Your dashboards now live in a dock. Everyone starts with every dashboard they can see, in the order the home chose, and on a tablet or computer the dock can sit on the left or right edge.
+- The dock's + slot adds a dashboard from a layout and a room you pick, with a face for each person who sees it.
+- Swipe sideways with one or two fingers, or two fingers on a trackpad, to move to the next or previous dashboard in your dock.
+- Every widget now runs sealed, kept apart from your dashboard and your sign-in, and Settings tells you when one was stopped and why.
+- A shared tablet can sleep when nobody touches it and wake when someone walks in, with a clock, a dimmed dashboard or a black screen in between.
+- Cameras show a speaker button for cameras with a microphone, and holding a camera opens it big and full screen.
+
+### Improvements
+
+- Dashboards open faster and widgets appear sooner, most of all on iPhones and wall tablets, and scrolling stutters less.
+- While editing, the layout picker, Add widget and Done sit together in one bar beside the dock.
+- Every dialog opens with an icon or picture, a short title and one line, with its buttons together at the bottom right.
+- Blur in Settings is a simple on or off switch.
+- Copy diagnostics shows which widget kept the page busy and when.
+
+### Bug Fixes
+
+- When one widget works your dashboard too hard, only that widget stops and says so, and the widgets beside it keep running.
+- When a change cannot be saved, such as moving a widget, you now see a message saying so.
+- A dashboard left open for days stays signed in.
+- On a slow connection, the dashboard keeps every device change while it catches up.
+- Menus, pickers and dropdowns inside a widget open right under the button you tapped.
+- Screen readers name more buttons, switches and fields across Settings and the widget library.
+
 ## 1.5.0-rc.7
 
 ### Bug Fixes
