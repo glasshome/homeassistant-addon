@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.5.1
+
+### Bug Fixes
+
+- A sensor with a very long history no longer stops your GlassHome widgets, and a widget that is waiting to start again now says so, so the dashboard never shows blank slots.
+
 ## 1.5.0
 
 Dash 1.5 is stable. Everything the 1.5 betas and release candidates added is here for everyone.
