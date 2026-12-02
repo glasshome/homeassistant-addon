@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.6.0-beta.1
+
+### New Features
+
+- GlassHome now speaks French, Spanish and German, from the first setup screen to every GlassHome widget, and each person in your home picks their own language, with dates, times and temperatures written the way their country writes them.
+- On a computer, turn the scroll wheel over a light to dim or brighten it, and over the thermostat, a fan or a speaker to turn it up or down. If you would rather hold Shift for that, Settings > General has a switch.
+
+### Improvements
+
+- In the Android app, Change server now also sits on the sign-in, setup and error screens, so you can move to another GlassHome without signing in first.
+
 ## 1.5.1
 
 ### Bug Fixes
